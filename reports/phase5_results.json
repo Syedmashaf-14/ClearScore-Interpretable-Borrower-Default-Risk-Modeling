@@ -1,0 +1,155 @@
+{
+  "leaderboard": [
+    {
+      "Model": "Vanilla Logistic Regression",
+      "CV ROC-AUC mean": 0.7500122794020856,
+      "CV ROC-AUC std": 0.006386109561499448,
+      "Configuration": "class_weight=balanced, penalty=l2, C=300.0, solver=newton-cholesky, max_iter=100",
+      "Test ROC-AUC": 0.7525876649841847,
+      "Tuned threshold": 0.6833440163881959,
+      "Test Log Loss": 0.5892632222755745,
+      "Test Brier Score": 0.20180872441085707,
+      "Precision at 0.50": 0.16291315104992704,
+      "Recall at 0.50": 0.6895810955961332,
+      "F1 at 0.50": 0.26356032226612613,
+      "Precision at tuned": 0.24116353796719092,
+      "Recall at tuned": 0.382921589688507,
+      "F1 at tuned": 0.29594272076372313
+    },
+    {
+      "Model": "Ridge Logistic Regression",
+      "CV ROC-AUC mean": 0.7500100716672404,
+      "CV ROC-AUC std": 0.0063904562410675055,
+      "Configuration": "class_weight=balanced, penalty=l2, C=1.0, solver=newton-cholesky, max_iter=100",
+      "Test ROC-AUC": 0.752706670405872,
+      "Tuned threshold": 0.685279808891474,
+      "Test Log Loss": 0.5891642639605665,
+      "Test Brier Score": 0.2017920497032129,
+      "Precision at 0.50": 0.16300761421319798,
+      "Recall at 0.50": 0.6898496240601504,
+      "F1 at 0.50": 0.2637035516321084,
+      "Precision at tuned": 0.24155666038059317,
+      "Recall at tuned": 0.3783566058002148,
+      "F1 at tuned": 0.2948624045202469
+    },
+    {
+      "Model": "Lasso Logistic Regression",
+      "CV ROC-AUC mean": 0.7495459648867309,
+      "CV ROC-AUC std": 0.006413571806789731,
+      "Configuration": "class_weight=balanced, penalty=l1, C=0.05, solver=liblinear, max_iter=100",
+      "Test ROC-AUC": 0.7527421022563585,
+      "Tuned threshold": 0.6884417516073447,
+      "Test Log Loss": 0.5897270337896726,
+      "Test Brier Score": 0.20200735023769453,
+      "Precision at 0.50": 0.1630014576335636,
+      "Recall at 0.50": 0.6906552094522019,
+      "F1 at 0.50": 0.263754294211147,
+      "Precision at tuned": 0.24504729609137962,
+      "Recall at tuned": 0.36868958109559613,
+      "F1 at tuned": 0.29441406668810977
+    },
+    {
+      "Model": "Random Forest",
+      "CV ROC-AUC mean": 0.7443770437224273,
+      "CV ROC-AUC std": 0.005557246124854482,
+      "Configuration": "class_weight=balanced, criterion=gini, max_depth=12, n_estimators=200",
+      "Test ROC-AUC": 0.7491711733405159,
+      "Tuned threshold": 0.5753953244161876,
+      "Test Log Loss": 0.5088646949562227,
+      "Test Brier Score": 0.1655789638667914,
+      "Precision at 0.50": 0.192659693686963,
+      "Recall at 0.50": 0.5539742212674543,
+      "F1 at 0.50": 0.28589246119733924,
+      "Precision at tuned": 0.23048211508553654,
+      "Recall at tuned": 0.3979591836734694,
+      "F1 at tuned": 0.2919046681110892
+    },
+    {
+      "Model": "Decision Tree",
+      "CV ROC-AUC mean": 0.7233779476318805,
+      "CV ROC-AUC std": 0.006286432856764921,
+      "Configuration": "class_weight=balanced, criterion=entropy, max_depth=6",
+      "Test ROC-AUC": 0.7287222333664908,
+      "Tuned threshold": 0.6301278165333425,
+      "Test Log Loss": 0.6099830878374786,
+      "Test Brier Score": 0.2089126209735312,
+      "Precision at 0.50": 0.15129691791272507,
+      "Recall at 0.50": 0.6656820622986036,
+      "F1 at 0.50": 0.2465562683375603,
+      "Precision at tuned": 0.20386137426549947,
+      "Recall at tuned": 0.4564983888292159,
+      "F1 at tuned": 0.28185360192323633
+    }
+  ],
+  "winning_logistic_model": "Vanilla Logistic Regression",
+  "odds_ratios": [
+    {
+      "Feature": "high_cat__ORGANIZATION_TYPE",
+      "Coefficient": 5.790031649896337,
+      "Odds ratio": 327.02337446808207
+    },
+    {
+      "Feature": "num__FLAG_DOCUMENT_10",
+      "Coefficient": -4.249437974986154,
+      "Odds ratio": 0.014272253018518442
+    },
+    {
+      "Feature": "num__FLAG_DOCUMENT_4",
+      "Coefficient": -4.029995808164013,
+      "Odds ratio": 0.017774404460891558
+    },
+    {
+      "Feature": "num__FLAG_DOCUMENT_2",
+      "Coefficient": 2.9493167619812706,
+      "Odds ratio": 19.09290427271014
+    },
+    {
+      "Feature": "low_cat__NAME_INCOME_TYPE_Student",
+      "Coefficient": -2.784432607940952,
+      "Odds ratio": 0.06176412356410528
+    },
+    {
+      "Feature": "high_cat__OCCUPATION_TYPE",
+      "Coefficient": 2.668487269616107,
+      "Odds ratio": 14.418141926209511
+    },
+    {
+      "Feature": "low_cat__NAME_INCOME_TYPE_Working",
+      "Coefficient": 2.6472284370626205,
+      "Odds ratio": 14.114864148820184
+    },
+    {
+      "Feature": "num__FLAG_DOCUMENT_12",
+      "Coefficient": -2.594596463695126,
+      "Odds ratio": 0.07467600447398341
+    },
+    {
+      "Feature": "low_cat__NAME_INCOME_TYPE_Commercial associate",
+      "Coefficient": 2.588206045706772,
+      "Odds ratio": 13.3058800387952
+    },
+    {
+      "Feature": "low_cat__NAME_INCOME_TYPE_State servant",
+      "Coefficient": 2.570383334411133,
+      "Odds ratio": 13.070833981155824
+    }
+  ],
+  "error_analysis": [
+    {
+      "Threshold type": "Default",
+      "Threshold": 0.5,
+      "True negatives": 29208,
+      "False positives": 13195,
+      "False negatives": 1156,
+      "True positives": 2568
+    },
+    {
+      "Threshold type": "Tuned",
+      "Threshold": 0.6833440163881959,
+      "True negatives": 37916,
+      "False positives": 4487,
+      "False negatives": 2298,
+      "True positives": 1426
+    }
+  ]
+}
