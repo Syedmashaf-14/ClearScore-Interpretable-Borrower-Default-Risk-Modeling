@@ -17,7 +17,6 @@ Use Python 3.11 and PowerShell.
 ```powershell
 git clone https://github.com/Syedmashaf-14/ClearScore-Interpretable-Borrower-Default-Risk-Modeling.git ClearScore
 cd ClearScore
-git switch feat/phase-5
 py -3.11 -m venv venv
 .\venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
@@ -46,3 +45,15 @@ From the `ClearScore` folder, run:
 ```
 
 Open `http://localhost:8501` to view the model comparison, ROC and precision–recall curves, odds ratios, and loan prediction demo.
+
+## Final Model Leaderboard
+
+| Model | CV ROC-AUC (mean ± SD) | Test ROC-AUC | Tuned threshold | Tuned test F1 |
+| --- | ---: | ---: | ---: | ---: |
+| Vanilla Logistic Regression | 0.7500 ± 0.0064 | 0.7526 | 0.6833 | 0.2959 |
+| Ridge Logistic Regression | 0.7500 ± 0.0064 | 0.7527 | 0.6853 | 0.2949 |
+| Lasso Logistic Regression | 0.7495 ± 0.0064 | 0.7527 | 0.6884 | 0.2944 |
+| Random Forest | 0.7444 ± 0.0056 | 0.7492 | 0.5754 | 0.2919 |
+| Decision Tree | 0.7234 ± 0.0063 | 0.7287 | 0.6301 | 0.2819 |
+
+See the [full test metrics](reports/phase5_results.json) and [consolidated report](reports/ClearScore-Consolidated-Report.pdf).
